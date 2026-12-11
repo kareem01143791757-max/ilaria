@@ -1,0 +1,48 @@
+ILARIA - CREDITS AND LICENCES
+=============================
+
+1) THE GODDESS (3D character) - ATTRIBUTION AND SHARE-ALIKE REQUIRED
+   Work:   "Anime girl model (rigged, textured, high poly)"
+   Author: major4zMeakrob (submitted to OpenGameArt by bart), 2011
+   Source: https://opengameart.org/content/anime-girl-model-rigged-textured-high-poly
+   Licence: Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
+            https://creativecommons.org/licenses/by-sa/3.0/
+
+   Changes made for this game (CC BY-SA 3.0 requires this list):
+   - the hood, cape and sleeves were removed;
+   - a fitted bodice, a gold waist band and a flared skirt were built around the body;
+   - shoulders, forearms and the head/neck were re-posed, and the staff was placed in her hand;
+   - the model was re-textured with new materials (skin, hair, cloth, gold, emissive glow);
+   - the halo rings and the staff orb are new geometry;
+   - the rigged mesh was baked to a static mesh for export to the game engine.
+
+   The adapted model ships inside this build in two files, and both are this same adaptation:
+     - goddess_nohood: static mesh, used in the prologue, the Silva scenes and the main menu
+     - heroine: rigged mesh, used in world.gd and silva3.gd
+   Both are distributed under the same licence, CC BY-SA 3.0. If you want the adapted model
+   as a separate file under CC BY-SA 3.0, ask and it will be provided.
+
+2) FONT - NOTICE REQUIRED
+   Work:   Noto Kufi Arabic, Medium weight
+   Author: Google LLC / The Noto Project Authors
+   Source: https://fonts.google.com/noto/specimen/Noto+Kufi+Arabic
+   Licence: SIL Open Font License 1.1 - https://openfontlicense.org/
+   Copyright 2015-2024 Google LLC / The Noto Project Authors.
+   Embedded in this build to render Arabic text.
+
+3) ENGINE - NOTICE REQUIRED
+   Godot Engine 4.3 - Juan Linietsky, Ariel Manzur and contributors
+   https://godotengine.org
+   Licence: MIT - https://godotengine.org/license
+   This game is built with Godot; the engine runtime (WebAssembly) is included in this build.
+
+4) CC0 ASSETS (public domain, no attribution required; credited as a courtesy)
+   tevy.dev models - CC0 1.0 - https://tevy.dev/models
+     hooded crow, cyclist, dog walker, hiker, Scots pine, silver birch,
+     jungle temple ruin doorway / column / wall / rubble, limestone boulder,
+     mossy rocks, bracken fern, hanging moss
+   Poly Haven - CC0 1.0 - https://polyhaven.com
+     forest_slope HDRI, aerial_grass_rock texture set, quiver_tree_01,
+     dead_tree_trunk, rock_moss_set_01
+   Kenney "Nature Kit" - CC0 1.0 - https://kenney.nl/assets/nature-kit
+     trees, bushes, rocks, columns, logs, mushrooms, grass
